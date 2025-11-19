@@ -1,0 +1,31 @@
+div{
+    width: 200px;
+    height: 200px;
+    background: red;
+    animation-name: olma;
+    animation-delay: 0,5s;
+    animation-duration: 2s;
+    animation-iteration-count: 3;
+}
+@keyframes olma{
+   0%{
+    margin: 0px;
+   }
+25%{
+    margin-left: 500px;
+   margin-top: 0;
+
+}
+50%{
+    margin-top: 300px;
+    margin-left: 500px;
+}
+75%{
+    margin-left:0px;
+    margin-top: 300px
+}
+100%{
+margin-top: 300px;
+margin-right: 0px;
+
+}
